@@ -85,4 +85,4 @@ it helps reuse of common model fields.
 6. We recommend the usage of python [classes](https://docs.python.org/3/tutorial/classes.html) whenever you have to deal with multiple functions with the same data.
 7. We recommend the usage of independent python [Function](https://docs.python.org/2.0/ref/function.html) only if the usage is straight forward and doesn't involve multiple other functions.
 8. Usage of [Typing](https://docs.python.org/3/library/typing.html#module-typing) is mandatory whenever there is arg or kwargs is used in a function.
-9. We do not recommend using Django queries only in the custom packages and other custom written files. 
+9. We do not recommend using Django queries in the custom build packages and other custom files. 
