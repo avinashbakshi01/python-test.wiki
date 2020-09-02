@@ -1,0 +1,1 @@
+Includes information related to system requirements and other stuff
