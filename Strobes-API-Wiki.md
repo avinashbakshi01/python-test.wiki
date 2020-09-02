@@ -96,7 +96,7 @@ it helps reuse of common model fields.
  
 **Folder structure**
 
-In this section, we will share our project folder structure and why is it in this way.
+In this section, we will share our project folder structure and explain why is it this way.
 
 
 **Recommended usage of VCS**
