@@ -45,7 +45,7 @@ These details are required to set up your development environment
 **Setting up your development environment**
 
 Follow the following steps to setup
-  1. configure Git and clone the current stable API code from the development branch.
+  1. Configure Git and clone the current stable API code from the development branch.
   2. Update .env and .tri_env files with a valid license key that will be shared with you.
   4. Log into Docker private registry using the license key with the command 
      `docker login docker.strobes.co` and pass `username: AWS` and  `password: license_key` 
