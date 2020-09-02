@@ -78,7 +78,7 @@ In this section, we try to keep it open and clear about the practices for develo
 
 1. We recommend following [PEP 8 -- Style Guide](https://www.python.org/dev/peps/pep-0008/)
 2. We use [ENUMS](https://docs.python.org/3/library/enum.html#creating-an-enum) based class which helps us access global reusable variables dynamically and also avoiding typing strings in-between code.
-3. We use DRF [GenericAPIViews](https://www.django-rest-framework.org/api-guide/generic-views/) which helps us from writing multiple views in `vieews.py`
+3. We use DRF [GenericAPIViews](https://www.django-rest-framework.org/api-guide/generic-views/) which helps us from writing multiple views in `views.py`
 4. We encourage the usage of [Abstract base classes](https://docs.djangoproject.com/en/3.1/topics/db/models/#abstract-base-classes) in `models.py`
 it helps reuse of common model fields.
 5. We recommend using [ModelSerializer](https://www.django-rest-framework.org/api-guide/serializers/#modelserializer) this helps to keep create and update logic in one place in `serializers.py`.
