@@ -84,5 +84,5 @@ it helps reuse of common model fields.
 5. We recommend using [ModelSerializer](https://www.django-rest-framework.org/api-guide/serializers/#modelserializer) this helps to keep create and update logic in one place in `serializers.py`.
 6. We recommend the usage of python [classes](https://docs.python.org/3/tutorial/classes.html) whenever you have to deal with multiple functions with the same data.
 7. We recommend the usage of independent python [Function](https://docs.python.org/2.0/ref/function.html) only if the usage is straight forward and doesn't involve multiple other functions.
-8. Usage of [Typing](https://docs.python.org/3/library/typing.html#module-typing) is mandatory whenever there is arg or kwargs is used in a function.
+8. Usage of [Typing](https://docs.python.org/3/library/typing.html#module-typing) is mandatory whenever there is `arg` or `kwargs` is used in a function.
 9. We do not recommend using Django queries in the custom build packages and other custom files. 
