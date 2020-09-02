@@ -86,3 +86,28 @@ it helps reuse of common model fields.
 7. We recommend the usage of independent python [Function](https://docs.python.org/2.0/ref/function.html) only if the usage is straight forward and doesn't involve multiple other functions.
 8. Usage of [Typing](https://docs.python.org/3/library/typing.html#module-typing) is mandatory whenever there is `arg` or `kwargs` is used in a function.
 9. We do not recommend using Django queries in the custom build packages and other custom files. 
+10. We recommend keeping common proper validation Error patterns
+11. We recommend logging for all kinds of exceptions.
+12. Never delete migrations.
+13. Never make changes to `models.py` without notice or discussion.
+14. Writing Unit Test for Django views is mandatory.
+
+ 
+**Folder structure**
+
+In this section, we will share our project folder structure and why is it in this way.
+
+
+**Recommended usage of VCS**
+* Run TestCases before pushing code to VCS.
+* Always maintain/create a new feature branch whenever you start working.
+* At the end of your work push the code only to your feature branch.
+* Pull the latest changes from the remote development branch.
+* Always merge your branch with remote development branch before raising a PR  
+* Use proper commit messages including bug reference id is recommended.
+* Describe what you have worked on clearly in PR while creating.
+
+### API References
+In this section, we will share API references.
+
+
