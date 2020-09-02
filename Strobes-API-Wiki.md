@@ -33,10 +33,11 @@ This section will help you with gathering system requirements to install the req
 
 **Required Details**
 
-These details are required to set up your development environment 
+These details are required to set up your development environment and before you start development
 * Strobes API GitHub access
 * docker env files (.env and .tri_env files)
 * development license key
+* API collection
 
 
 **Setting up your development environment**
@@ -55,15 +56,14 @@ Follow the following steps to setup
 
 We have about 8 containers in our docker environment which are listed out below with a small introduction
 
-*  `api` the strobes rest API is packaged in this container and served on port `8000` 
+*  `api` the strobes API is packaged in this container and served on port `8000` 
 *  `postgres` database for strobes rest API is packaged in this container and served on port `5432`
-
-*  `celery` is the messaging queue for `celery` container which should be accessible on port `5432`
-*  `celery` is the messaging queue for `celery` container which should be accessible on port `5432`
-
+*  `celery` the strobes API is packaged in this container to run async tasks and periodic tasks, the monitoring tool flower is served on `5555`
+*  `triangulum`  is a microservice that acts as a bridge between various analyzers and Strobes is  packaged in this container and served on port `50051` 
 *  `rabbitmq` is the messaging queue for `celery` container which should be accessible on port `5432`
-*  `rabbitmq_tri` is the messaging queue for `celery` container which should be accessible on port `5432`
-
+*  `rabbitmq_tri` is the messaging queue for `triangulum` container which should be accessible on port `5432`
+*  `logstash` is used to pre-process `api` logs before passing it to `elasticsearch` is packaged in this container and served on port `5959` 
+*  `elasticsearch` is used to stream logs of `api` and `triangulum` is packaged in this container and served on port `9200` 
 
 
  
