@@ -12,8 +12,9 @@ Strobes API is the central core API base for the Strobes product with which the 
 * Elasticsearch v7.7.0
 * Logstash v7.7.0
 
-
 ***
+
+
 
 ### Setup 
 This section will help you with gathering system requirements to install the required software and set up your development environment in your local machine.
@@ -21,7 +22,7 @@ This section will help you with gathering system requirements to install the req
 **System Requirements**
 
 * Windows 10 64-bit: Pro, Enterprise, or Education (Build 16299 or later).
-* 64 bit processor
+* 64-bit processor
 * 6GB system RAM
 
 **Required Softwares**
@@ -47,12 +48,17 @@ Follow the following steps to setup
   2. Update .env and .tri_env files with a valid license key that will be shared with you
   4. Open Windows Powershell and log into Docker private registry using the license key with the command `docker login docker.strobes.co` and pass `username: AWS` and  `password: license_key` 
   3. Then run the command `docker-compose build` and then `docker-compose up` which will build your docker containers and run it
+
+***
+
+
+
+
+### Development 
+This section will give you a clear idea about the containers used in the `docker-compose.yml` file and our coding practices and development flow.
+
  
-
-
-### Development
-
-**Brief Introduction of containers**
+**Brief Introduction of our docker containers**
 
 We have about 8 containers in our docker environment which are listed out below with a small introduction
 
@@ -66,4 +72,4 @@ We have about 8 containers in our docker environment which are listed out below 
 *  `elasticsearch` is used to stream logs of `api` and `triangulum` is packaged in this container and served on port `9200` 
 
 
- 
+**Coding practices**
