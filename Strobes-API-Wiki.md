@@ -26,7 +26,7 @@ This section will help you with gathering system requirements to install the req
 
 **Required Softwares**
 
-* [Docker ](https://docs.docker.com/docker-for-windows/install/)
+* [Docker ](https://docs.docker.com/docker-for-windows/install/) (setup linux based containers)
 * [Visual Studio Code ](https://code.visualstudio.com/) also install code linting extenstion pyright
 * [Git](https://git-scm.com/)
 * [Insomnia Core](https://insomnia.rest/)
@@ -45,10 +45,25 @@ Follow the following steps to setup
   1. Configure Git and clone the current stable API code from the development branch
   2. Update .env and .tri_env files with a valid license key that will be shared with you
   4. Open Windows Powershell and log into Docker private registry using the license key with the command `docker login docker.strobes.co` and pass `username: AWS` and  `password: license_key` 
-  3. Then run `docker-compose build` and `docker-compose up` which will build your docker containers and run it
+  3. Then run the command `docker-compose build` and then `docker-compose up` which will build your docker containers and run it
  
 
 
 ### Development
+
+**Brief Introduction of containers**
+
+We have about 8 containers in our docker environment which are listed out below with a small introduction
+
+*  `api` the strobes rest API is packaged in this container and served on port `8000` 
+*  `postgres` database for strobes rest API is packaged in this container and served on port `5432`
+
+*  `celery` is the messaging queue for `celery` container which should be accessible on port `5432`
+*  `celery` is the messaging queue for `celery` container which should be accessible on port `5432`
+
+*  `rabbitmq` is the messaging queue for `celery` container which should be accessible on port `5432`
+*  `rabbitmq_tri` is the messaging queue for `celery` container which should be accessible on port `5432`
+
+
 
  
