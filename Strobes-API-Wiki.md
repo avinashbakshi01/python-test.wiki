@@ -72,7 +72,7 @@ We have about 8 containers in our docker environment which are listed out below 
 *  `elasticsearch` is used to stream logs of `api` and `triangulum` is packaged in this container and served on port `9200` 
 
 
-**Coding practices**
+**Coding/Development practices**
 
 In this section, we try to keep it open and clear about the practices for developers while coding for strobes API.
 
@@ -91,7 +91,7 @@ it helps reuse of common model fields.
 12. Never delete migrations.
 13. Never make changes to `models.py` without notice or discussion.
 14. Writing Unit Test for Django views is mandatory.
-
+15. Always update collections whenever there is any change in API. 
  
 **Folder structure**
 
