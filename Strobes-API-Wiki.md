@@ -91,7 +91,8 @@ it helps reuse of common model fields.
 12. Never delete migrations.
 13. Never make changes to `models.py` without notice or discussion.
 14. Writing Unit Test for Django views is mandatory.
-15. Always update collections whenever there is any change in API. 
+15. Always update collections whenever there is any change in API.
+16. Also document about each API in Insomnia this makes discussions less time consuming for both the backend and the frontend team. 
  
 **Folder structure**
 
