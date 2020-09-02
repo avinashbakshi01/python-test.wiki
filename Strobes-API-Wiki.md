@@ -73,3 +73,16 @@ We have about 8 containers in our docker environment which are listed out below 
 
 
 **Coding practices**
+
+In this section, we try to keep it open and clear about the practices for developers while coding for strobes API.
+
+1. We recommend following [PEP 8 -- Style Guide](https://www.python.org/dev/peps/pep-0008/)
+2. We use [ENUMS](https://docs.python.org/3/library/enum.html#creating-an-enum) based class which helps us access global reusable variables dynamically and also avoiding typing strings in-between code.
+3. We use DRF [GenericAPIViews](https://www.django-rest-framework.org/api-guide/generic-views/) which helps us from writing multiple views in `vieews.py`
+4. We encourage the usage of [Abstract base classes](https://docs.djangoproject.com/en/3.1/topics/db/models/#abstract-base-classes) in `models.py`
+it helps reuse of common model fields.
+5. We recommend using [ModelSerializer](https://www.django-rest-framework.org/api-guide/serializers/#modelserializer) this helps to keep create and update logic in one place in `serializers.py`.
+6. We recommend the usage of python [classes](https://docs.python.org/3/tutorial/classes.html) whenever you have to deal with multiple functions with the same data.
+7. We recommend the usage of independent python [Function](https://docs.python.org/2.0/ref/function.html) only if the usage is straight forward and doesn't involve multiple other functions.
+8. Usage of [Typing](https://docs.python.org/3/library/typing.html#module-typing) is mandatory whenever there is arg or kwargs is used in a function.
+9. We do not recommend using Django queries only in the custom packages and other custom written files. 
