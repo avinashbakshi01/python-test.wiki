@@ -113,6 +113,7 @@ In this section, we will share our project folder structure and explain why is i
 
 
 ### API References
-In this section, we will share API references.
+
+All API collections are documented and will available here.
 
 
