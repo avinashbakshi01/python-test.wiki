@@ -654,6 +654,39 @@ In this section, we will share our project folder structure and explain why is i
 
 ```
 
+**StrobesAPI**
+StrobesAPI helps in finding vulnerabilities in your project
+
+
+This contains 
+* Apps such as strobesAPI, mainAPI, bugsAPI, connectorsAPI, analyticsAPI, notificationAPI and priorityAPI
+* configurations such as nginx, logstash, rabbitmq
+* log files
+* media files 
+* templates
+* Docker files such as Dockerfile and docker-compose file
+* Environmental files such as .env and tri_env
+* initial.py file 
+
+**Apps**
+1. strobesAPI - This is the main folder which contains heart of the project.
+  * settings.py - This file contains all the settings that include INSTALLED_APPS, MIDDLEWARE, DATABASES, TEMPLATES, AUTHENTICATION_BACKENDS, JWT configs, REST_FRAMEWORK, CACHES, Celery settings, RABBITMQ settings, logstash settings, STATIC and MEDIA settings
+  * urls.py - This file contains parent URLs for all the apps.
+  * global_enums.py - This file contains default Enums that are required in entire project
+
+2. mainAPI - This app contains all the models required for other apps.
+  * models - This directory contains app wise files for models ie. analytics_models, bugs_models, connectors_models, notification_models and main_models.
+  * migrations - Migration files are stored here.
+  * signals - This directory contains app wise files for django signals.
+  
+**initial.py**
+* This file is used at the time of initializing the project as it is included in docker-compose.yml.
+* We can add any dependent code in this file.
+
+
+
+
+
 
 **Recommended usage of VCS**
 * Run TestCases before pushing code to VCS.
