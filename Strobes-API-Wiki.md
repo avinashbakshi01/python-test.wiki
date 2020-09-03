@@ -105,7 +105,7 @@ In this section, we will share our project folder structure and explain why is i
 * At the end of your work push the code only to your feature branch.
 * Pull the latest changes from the remote development branch.
 * Always merge your branch with remote development branch before raising a PR  
-* Use proper commit messages including bug reference id is recommended.
+* Use proper commit messages including issue reference id.
 * Describe what you have worked on clearly in PR while creating.
 
 ***
